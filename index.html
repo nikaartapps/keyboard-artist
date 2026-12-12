@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Keyboard Artist Support</title>
+<meta name="description" content="Support for Keyboard Artist, an iPad keyboard you draw and color yourself.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F4EFE6'/%3E%3Ctext x='32' y='46' font-family='system-ui,sans-serif' font-weight='900' font-size='38' fill='%231F4BFF' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --bg: #F4EFE6; --ink: #16161A; --muted: rgba(22,22,26,.62); --faint: rgba(22,22,26,.38); --blue: #1F4BFF; --pink: #FF2D8A; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111114; --ink: #F4EFE6; --muted: rgba(244,239,230,.66); --faint: rgba(244,239,230,.4); --blue: #6F8BFF; } }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+         -webkit-font-smoothing: antialiased; padding: clamp(24px, 6vw, 96px); line-height: 1.5; }
+  main { max-width: 64ch; }
+  .back { display: inline-block; margin-bottom: 36px; color: var(--faint); text-decoration: none; font-weight: 600; }
+  h1 { font-weight: 900; font-size: clamp(40px, 7vw, 76px); line-height: .95; letter-spacing: -.04em; color: var(--blue); text-wrap: balance; }
+  h1 .dot { color: var(--pink); }
+  .lead { margin-top: 20px; font-size: 20px; font-weight: 600; color: var(--ink); }
+  .updated { margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--faint); letter-spacing: .03em; text-transform: uppercase; }
+  h2 { margin-top: 44px; font-weight: 800; font-size: clamp(20px, 2.4vw, 26px); letter-spacing: -.02em; }
+  p, li { margin-top: 12px; font-size: 17px; font-weight: 500; color: var(--muted); text-wrap: pretty; }
+  ul { margin-top: 4px; padding-left: 22px; } li::marker { color: var(--pink); }
+  a { color: var(--blue); }
+  footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--faint); font-size: 15px; color: var(--faint); }
+  footer a { text-decoration: none; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Keyboard Artist<span class="dot">.</span></h1>
+    <p class="lead">An iPad keyboard you design yourself: draw on the keys, paint them any color, then type with it everywhere.</p>
+
+    <h2>Turn the keyboard on</h2>
+    <ul>
+      <li>Open Settings → General → Keyboard → Keyboards → Add New Keyboard and choose Keyboard Artist.</li>
+      <li>Tap Keyboard Artist in that list and turn on Allow Full Access. The keyboard needs it only to see the designs you make in the app; what you type never leaves your iPad.</li>
+      <li>In any text field, hold the globe key and pick Keyboard Artist. The “Try It” button in the app opens a field for this.</li>
+      <li>On Keyboard Artist, tap the language key (RU / EN) to switch between Russian and English. Touch and hold it to switch to another keyboard; with a single language turned on, a tap switches keyboards.</li>
+      <li>Changes you make in the app show up on an open keyboard right away. If the keyboard is open in another app and hasn’t updated, hide it and bring it up again.</li>
+    </ul>
+
+    <h2>Design your keys</h2>
+    <ul>
+      <li><b>Step 1, Theme</b>: pick one of 48 themes or a blank keyboard. Any theme can be undone.</li>
+      <li><b>Step 2, Keyboard</b>: paint keys any color — tap a key or drag across a row. Advanced settings hold the font, weight and key style.</li>
+      <li><b>Step 3, Keys</b>: tap a key to draw on it with your finger or Apple Pencil, or give it a photo, label, symbol, font and colors. The arrows move to the next key; drawings save themselves.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Questions, bugs or ideas: <a href="mailto:nika+keyboardartist@animatya.com?subject=Keyboard%20Artist">nika+keyboardartist@animatya.com</a></p>
+
+    <footer><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+  </main>
+</body>
+</html>
